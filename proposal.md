@@ -17,7 +17,7 @@ The three main problems are:
 The audit was performed on the live website using Mobile emulation and Slow 4G throttling.
 
 | Category | Score | Top Finding | Fix |
-| --- | --- | --- | --- |
+|---|---:|---|---|
 | Performance | 93 | Render-blocking stylesheet (style.css) | Review CSS and layout to reduce unnecessary rendering work |
 | Accessibility | 100 | No failed automated audits | Continue manual accessibility testing |
 | Best Practices | 96 | Browser errors logged to console (favicon 404) | Add a favicon.ico and link it in the head |
@@ -59,15 +59,16 @@ The project will use the following tools and technologies:
 
 The development will be completed in three phases:
 
-- **Phase 1 – Foundation:** Improve the website structure, performance, accessibility, security, and responsive design.
-- **Phase 2 – Main Features:** Build the searchable book catalogue and the Notify Me form with a backend API and database.
-- **Phase 3 – Testing and Launch:** Test the website on different devices, fix bugs, check all features, and prepare it for launch.
+1. **Phase 1 – Foundation:** Improve the website structure, performance, accessibility, security, and responsive design.
+2. **Phase 2 – Main Features:** Build the searchable book catalogue and the Notify Me form with a backend API and database.
+3. **Phase 3 – Testing and Launch:** Test the website on different devices, fix bugs, check all features, and prepare it for launch.
 
 ## 7. How We Work
 
 The team will use Git and GitHub to organize development and avoid losing each other's work.
 
 - Each developer creates a separate branch for their task.
+- Developers should regularly fetch and merge the latest changes from the main branch into their own branches to reduce merge conflicts.
 - Developers commit their changes regularly.
 - They push their branches to GitHub and open pull requests.
 - Team members review the changes and leave comments or request improvements.
@@ -87,10 +88,8 @@ A static website using HTML and CSS is suitable for the About page because its c
 
 ### Question 2: The Three Most Important Problems
 
-The first important problem is poor performance (score 38), especially the large 2.4 MB hero image, which causes an LCP of 7.8 seconds. We should resize and compress the image and use modern image formats. The second problem is low accessibility (score 72), caused by low text contrast and missing alternative text for book covers. We should improve contrast and add descriptive alt text. The third problem is poor security practices (score 75), so we should enable HTTPS and redirect all HTTP traffic to HTTPS.
+The first problem is poor performance (score 38), caused by a large 2.4 MB hero image that leads to an LCP of 7.8 seconds, which affects mobile users and people with slow internet connections. We should resize and compress the image and use modern image formats. The second problem is low accessibility (score 72), caused by low text contrast and missing alternative text for book covers, which affects users with visual impairments and screen readers. We should improve text contrast and add descriptive alt text. The third problem is poor security practices (score 75) because the website uses HTTP instead of HTTPS, which puts visitors' data at risk; we should enable HTTPS and redirect all HTTP traffic to HTTPS.
 
 ### Question 3: Development Plan
 
-First, the team should improve the website foundation by fixing performance, accessibility, and security issues. Second, the team should build the main features, including the updated book catalogue, search functionality, and Notify Me form with an API and database. Third, the team should test the website on different devices, fix bugs, and prepare it for launch.
-
-Developers should use separate Git branches for their tasks and push their changes to GitHub. They should create pull requests so other team members can review the code and suggest improvements before merging into the main branch. This workflow helps prevent conflicts and keeps the project organized.
+First, the team should improve the website foundation by fixing performance, accessibility, and security issues. Second, the team should build the main features, including the updated book catalogue, search functionality, and Notify Me form with an API and database. Third, the team should test the website on different devices, fix bugs, and prepare it for launch. Developers should use separate Git branches for their tasks and open pull requests so other team members can review the code before merging into the main branch. This workflow prevents conflicts and keeps the project organized.
